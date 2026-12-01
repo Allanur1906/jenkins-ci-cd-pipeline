@@ -1,0 +1,17 @@
+# IDE files
+.idea/
+.vscode/
+
+# macOS files
+.DS_Store
+
+# Java build files
+target/
+*.class
+
+# Logs
+*.log
+
+# Secrets
+.env
+.env.*
